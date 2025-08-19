@@ -1,0 +1,23 @@
+{
+  "easy": [
+    "apple", "book", "cat", "dog", "egg", "fish", "go", "hat", "ice", "jump",
+    "key", "lamp", "map", "nose", "open", "pen", "queen", "red", "sun", "top",
+    "up", "van", "wet", "xray", "yak", "zoo", "ant", "box", "cup", "desk",
+    "ear", "fan", "gum", "hill", "ink", "jam", "kite", "leaf", "milk", "net",
+    "owl", "pig", "quiz", "rope", "sock", "tap", "urn", "vest", "web", "zip"
+  ],
+  "medium": [
+    "animal", "banana", "camera", "danger", "energy", "flower", "guitar", "honest", "island", "jungle",
+    "kitten", "ladder", "moment", "nature", "orange", "planet", "quartz", "rocket", "silver", "ticket",
+    "unique", "velvet", "window", "yellow", "zebra", "bottle", "castle", "dragon", "eleven", "finger",
+    "giant", "hunter", "impact", "jacket", "keeper", "leader", "market", "native", "option", "pirate",
+    "quiver", "rescue", "secret", "talent", "urgent", "valley", "wander", "xenial", "yonder", "zephyr"
+  ],
+  "hard": [
+    "absolutely", "backgrounds", "capitalized", "determining", "encyclopedia", "fundamental", "geographic", "hypothesis", "investigate", "judgmental",
+    "kaleidoscope", "legislation", "metropolitan", "neuroscience", "organization", "phenomenally", "questionable", "revolutionary", "substantially", "transformation",
+    "underestimate", "vulnerability", "withholding", "xenophobia", "yachtsmanship", "zigzagging", "artificially", "biochemical", "circumstance", "discouraging",
+    "exaggerated", "fascination", "gratification", "hallucinate", "imprisonment", "jurisdiction", "knowledgeable", "legitimately", "magnificent", "notoriously",
+    "observation", "pragmatism", "qualitative", "rationality", "sophisticated", "thermometer", "unpredictable", "verification", "willingness", "xylophonist"
+  ]
+}
